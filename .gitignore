@@ -1,0 +1,9 @@
+.env
+*.session
+*.session-journal
+presence.sqlite3*
+monitor.log*
+*.csv
+.venv/
+__pycache__/
+*.py[cod]
